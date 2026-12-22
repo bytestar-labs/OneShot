@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="OneShot app icon">
+
 # OneShot
 
 OneShot is a native Mac app for organizing media, editing photos and cutting video.
