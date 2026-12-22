@@ -1,32 +1,22 @@
 # OneShot
 
-A fast, local-first screenshot and screen-capture utility for macOS.
+OneShot is a native Mac app for organizing media, editing photos and cutting video.
 
-## Features
+Keep your photos, videos and audio together in one library. Copy files in or link the folders you already have, take screenshots or record your screen, then start editing right from the library.
 
-- Global hotkey overlay capture for any region of the screen
-- Window-based capture for snapping a specific window cleanly
-- Inline editor for cropping, annotating, and adjusting captures
-- Built-in library to browse, manage, and re-edit past captures
-- Menu bar quick access
-- Export to common image formats
+[Mac App Store](https://apps.apple.com/app/id6770460421) · [Website](https://hioneshot.app) · [Release notes](https://hioneshot.app/en/changelog)
 
-OneShot is local-first: no account, no analytics, no network calls.
-Your captures stay on your Mac.
+## Send feedback
+
+Email [support@hioneshot.app](mailto:support@hioneshot.app) or post on GitHub:
+
+- [Report a bug](https://github.com/bytestar-labs/OneShot/issues/new?template=bug_report.yml)
+- [Suggest a feature](https://github.com/bytestar-labs/OneShot/issues/new?template=feature_request.yml)
+
+Posts on GitHub are public, so use email for anything private.
 
 ## Requirements
 
-- macOS 14.0 or later
-- Apple Silicon or Intel (universal binary)
+macOS 14 or later
 
-## Status
-
-OneShot is currently in TestFlight beta. Public release coming soon.
-
-## Privacy
-
-See [PRIVACY.md](./PRIVACY.md).
-
-## Feedback
-
-Found a bug or have a feature request? Please open an issue.
+[Privacy Policy](https://hioneshot.app/en/privacy) · [Terms of Use](https://hioneshot.app/en/terms)

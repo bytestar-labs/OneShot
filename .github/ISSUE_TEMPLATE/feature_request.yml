@@ -1,0 +1,11 @@
+name: Suggest a feature
+description: Tell us what you'd like to do in OneShot.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+      description: You can drag in screenshots or recordings. This post will be public.
+    validations:
+      required: true
